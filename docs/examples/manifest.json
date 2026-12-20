@@ -1,0 +1,41 @@
+{
+  "protocolVersion": 1,
+  "id": "com.example.myaddon",
+  "name": "My Lossless Addon",
+  "version": "1.0.0",
+  "description": "High-resolution 16/24-bit FLAC catalog.",
+  "author": "Your Name",
+  "homepage": "https://example.com",
+  "logo": "/logo.png",
+  "resources": [
+    { "name": "catalog" },
+    { "name": "search", "types": ["tracks", "albums", "artists", "playlists"] },
+    { "name": "meta", "types": ["track", "album", "artist", "playlist"] },
+    { "name": "stream", "idPrefixes": ["trk_", "isrc:", "mbid:"] }
+  ],
+  "catalogs": [
+    {
+      "id": "featured-albums",
+      "title": "Featured Albums",
+      "subtitle": "24-bit masters",
+      "itemType": "albums",
+      "layout": "hero",
+      "pageSize": 10
+    },
+    {
+      "id": "fresh-tracks",
+      "title": "Fresh Tracks",
+      "subtitle": null,
+      "itemType": "tracks",
+      "layout": "list",
+      "pageSize": 12
+    }
+  ],
+  "idPrefixes": ["trk_", "alb_", "art_", "pl_"],
+  "behaviorHints": {
+    "requiresAuth": false,
+    "supportsScrobble": false,
+    "supportsRange": true,
+    "maxConcurrentStreams": 2
+  }
+}

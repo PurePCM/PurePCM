@@ -1,0 +1,15 @@
+Copyright (c) 2026 PurePCM. All rights reserved.
+
+This software (including its compiled APK binaries) is proprietary and
+source-closed. It is provided "as is", without warranty of any kind,
+express or implied, including but not limited to the warranties of
+merchantability, fitness for a particular purpose, and noninfringement.
+
+You may download and install the official APK releases from this
+repository for personal, non-commercial use. You may not redistribute,
+resell, sublicense, reverse engineer, or publish modified versions of
+the application without explicit written permission from the copyright
+holder.
+
+Documentation and example JSON files in the `docs/` directory may be
+used freely to build and publish compatible PurePCM plugins.
