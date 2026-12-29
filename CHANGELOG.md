@@ -2,6 +2,14 @@
 
 All notable releases of PurePCM will be documented in this file.
 
+## [1.2.1] - 2026-12-30
+
+### Fixed
+- Fixed native ALAC (`.m4a`) decoder crash (`SIGSEGV`) on Android ARM/ARM64 devices caused by missing little-endian detection in `EndianPortable.c`, and hardened packet boundary checks.
+- Fixed USB Exclusive DAC handoff on pause for multi-interface DACs (playback + mic) by claiming all USB Audio interfaces, releasing streaming interfaces before the control interface, and cleanly re-attaching `snd-usb-audio` so other apps (YouTube, etc.) play immediately without replugging.
+- Restored USB DAC hardware volume to 0 dB (`volMax`) on release so other apps play at normal volume instead of staying attenuated by PurePCM's hardware volume level.
+- Fixed stale Signal Path / Audio Info and Now Playing metadata by refreshing immediately once the native decoder and USB output open and whenever the Audio Info sheet is opened.
+
 ## [1.2.0] - 2026-12-30
 
 ### Added
